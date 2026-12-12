@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SuperLauncher" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sl_primary</item>
+        <item name="colorSecondary">@color/sl_secondary</item>
+        <item name="android:colorBackground">@color/sl_background</item>
+        <item name="colorSurface">@color/sl_surface</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorOnSurface">@color/sl_text_primary</item>
+        <item name="android:windowBackground">@color/sl_background</item>
+    </style>
+</resources>

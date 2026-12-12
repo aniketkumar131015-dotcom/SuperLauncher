@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Super Launcher</string>
+    <string name="phase_badge">Phase 1 Foundation</string>
+    <string name="title_customization">Customize Launcher</string>
+    <string name="title_theme_gallery">Theme Studio (108+)</string>
+    <string name="title_custom_theme">Custom Color Creator</string>
+    <string name="title_presets">Saved UI Presets</string>
+    <string name="search_launcher_hint">Search themes or quick tools…</string>
+    <string name="search_themes_hint">Search 108+ themes by name or style…</string>
+    <string name="apply_theme">Apply Theme</string>
+    <string name="save_theme">Save Custom Theme</string>
+    <string name="save_preset">Save Current Setup</string>
+    <string name="reset_defaults">Reset to Defaults</string>
+    <string name="no_themes_found">No matching themes found</string>
+    <string name="no_presets_saved">No saved UI presets yet.\nTap "Save Current Setup" above to store your first setup.</string>
+</resources>
